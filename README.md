@@ -1,16 +1,24 @@
-## Hi there 👋
+Pavan M
 
-<!--
-**Pavan-git-hubb/Pavan-git-hubb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am currently in my final year of BCA and interested in working in data analysis and business intelligence. I enjoy working with datasets, understanding patterns, and building dashboards that make data easier to interpret.
 
-Here are some ideas to get you started:
+Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+SQL – Joins, Aggregations, Filtering
+Power BI – Dashboard creation, DAX basics, Data modeling
+Excel – Pivot tables, formulas, data cleaning
+Python – Pandas, basic data visualization
+
+Projects
+
+Telecom Customer Churn Analysis – Built an interactive Power BI dashboard to analyze customer churn patterns and identify key retention factors.
+
+Retail Sales Analysis – Performed exploratory data analysis on retail data and created KPI-based dashboards.
+
+Currently Improving
+
+Improving my SQL skills and learning more about predictive modeling using Python.
+
+Goal
+
+To start my career as a Data Analyst and gain hands-on experience working with real business data.
